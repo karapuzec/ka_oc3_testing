@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="bootstrap.php" colors="true">
+	<php>
+		<!-- override in phpunit.xml or with environment variables -->
+		<env name="KA_TEST_STORE_DIR" value="" />
+	</php>
+	<testsuites>
+		<testsuite name="platform">
+			<directory>tests</directory>
+		</testsuite>
+	</testsuites>
+</phpunit>
