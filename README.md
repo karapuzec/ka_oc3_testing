@@ -6,6 +6,8 @@ a one-command fresh store (clean OpenCart + your packages installed through the 
 SMTP/IMAP server, and Playwright helpers for browser tests. Module repositories keep their own tests and use this
 platform as a dependency. Tested with OpenCart 3.0.1.2 - 3.0.5.1.
 
+See [AGENTS.md](AGENTS.md) for instructions for AI agents.
+
 ## Requirements
 
 - PHP 8.1+ CLI with mysqli, zip, gd, curl, mbstring (PHP 7.4 works with `composer config platform-check false`
