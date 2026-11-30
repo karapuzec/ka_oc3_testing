@@ -14,8 +14,13 @@ abstract class TestCase extends \PHPUnit\Framework\TestCase {
 	/** @var OcApp */
 	protected $oc;
 
-	public function __construct(...$args) {
-		parent::__construct(...$args);
+	/*
+		PHPUnit 9 passes @dataProvider sets only to a constructor with two or more declared
+		parameters (TestBuilder), a variadic constructor got no data and tests failed with
+		ArgumentCountError.
+	*/
+	public function __construct($name = null, array $data = array(), $dataName = '') {
+		parent::__construct($name, $data, $dataName);
 		$this->setRunTestInSeparateProcess(true);
 		$this->setPreserveGlobalState(false);
 	}
