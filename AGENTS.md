@@ -21,7 +21,7 @@ or point `KA_TEST_PLATFORM_DIR` at another checkout:
 
 ```sh
 PLATFORM_DIR=${KA_TEST_PLATFORM_DIR:-tests/platform}
-[ -d "$PLATFORM_DIR" ] || git clone -q --depth 1 --branch "${KA_TEST_PLATFORM_REF:-v1.0.0}" \
+[ -d "$PLATFORM_DIR" ] || git clone -q --depth 1 --branch "${KA_TEST_PLATFORM_REF:-v1.0.1}" \
 	https://github.com/karapuzec/ka_oc3_testing "$PLATFORM_DIR"
 ```
 

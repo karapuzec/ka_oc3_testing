@@ -22,7 +22,7 @@ OpenCart, GreenMail and the Ka Extensions package are downloaded by the scripts;
 ## Install
 
 ```sh
-git clone --depth 1 --branch v1.0.0 https://github.com/karapuzec/ka_oc3_testing
+git clone --depth 1 --branch v1.0.1 https://github.com/karapuzec/ka_oc3_testing
 cd ka_oc3_testing && composer install
 ```
 
@@ -149,7 +149,7 @@ Use the browser tests (Playwright) for JS-driven flows; run the PHP built-in ser
 
    ```sh
    PLATFORM_DIR=${KA_TEST_PLATFORM_DIR:-tests/platform}
-   [ -d "$PLATFORM_DIR" ] || git clone -q --depth 1 --branch "${KA_TEST_PLATFORM_REF:-v1.0.0}" \
+   [ -d "$PLATFORM_DIR" ] || git clone -q --depth 1 --branch "${KA_TEST_PLATFORM_REF:-v1.0.1}" \
    	https://github.com/karapuzec/ka_oc3_testing "$PLATFORM_DIR"
    [ -d "$PLATFORM_DIR/vendor" ] || (cd "$PLATFORM_DIR" && composer install)
    ```
